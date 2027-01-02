@@ -1,4 +1,4 @@
-name: Build Android APK
+name: Build BLACKBACK Car Driving Simulator APK
 
 on:
   push:
@@ -74,5 +74,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: BLACKBACK-CAR-RACING-UPDATED-APK
+          name: BLACKBACK-CAR-DRIVING-SIMULATOR-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
