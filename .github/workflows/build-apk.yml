@@ -23,6 +23,11 @@ jobs:
         run: npx cap add android
       - name: Sync Android project
         run: npx cap sync android
+      - name: Lock Android game to landscape
+        shell: bash
+        run: |
+          MANIFEST=android/app/src/main/AndroidManifest.xml
+          sed -i 's/android:name=".MainActivity"/android:name=".MainActivity" android:screenOrientation="landscape"/' "$MANIFEST"
       - name: Install BLACKBACK Android launcher icon
         shell: bash
         run: |
